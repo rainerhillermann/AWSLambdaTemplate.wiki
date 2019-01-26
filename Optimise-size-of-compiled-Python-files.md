@@ -1,1 +1,1 @@
-1. Use -OO option in "compileall" to remove docstrings and strip out asserts.
+1. Use -OO switch in "compileall" command to remove docstrings and strip out asserts.
