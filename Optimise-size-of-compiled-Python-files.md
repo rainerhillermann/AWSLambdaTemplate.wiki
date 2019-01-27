@@ -1,2 +1,3 @@
-1. Use -OO switch in "compileall" command to remove docstrings and strip out asserts.
+1. Use -OO switch in "compileall" command to remove docstrings and strip out asserts
 2. Delete *.py files and keep *.pyc
+3. Profile code and only keep files that are used
